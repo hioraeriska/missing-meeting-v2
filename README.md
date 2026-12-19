@@ -1,9 +1,9 @@
 # Elevator Promotion
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
-[![entry](https://img.shields.io/badge/entry-one--liner-green)](https://make.fun/competitions/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
-[![repo](https://img.shields.io/badge/repo-missing--meeting--v2-orange)](https://github.com/hioraeriska/missing-meeting-v2)
+[![make.fun · u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+[![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/hioraeriska/missing-meeting-v2/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+[![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/hioraeriska/missing-meeting-v2/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 
 A one-sentence excuse for missing a meeting, written as a fresh make.fun entry.
 
-Run with `npx tsx main.ts`; it writes `entry.txt` to `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
+Run with `node main.ts`; it writes `entry.txt` to `MAKEFUN_OUTPUT_DIR` (fallback `/output`).
